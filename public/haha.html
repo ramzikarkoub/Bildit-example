@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SDK Test</title>
+  </head>
+  <body>
+    <h1>Testing Bildit SDK</h1>
+    <div id="bildit-homepage-carousel"></div>
+
+    <script src="https://your-domain.vercel.app/sdk.js"></script>
+    <script>
+      BilditSDK.renderCarousel({
+        container: "#bildit-homepage-carousel",
+        contentId: "homepage-carousel",
+      });
+    </script>
+  </body>
+</html>

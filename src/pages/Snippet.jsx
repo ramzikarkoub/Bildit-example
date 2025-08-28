@@ -11,7 +11,7 @@ function CodeBlock({ code }) {
 export default function Snippet() {
   const contentId = "homepage-carousel";
   const snippet = `<div id="bildit-${contentId}"></div>
-<script src="https://your-domain/sdk.js"></script>
+<script src="https://bildit-example.vercel.app/sdk.js"></script>
 <script>
   BilditSDK.renderCarousel({
     container: "#bildit-${contentId}",
