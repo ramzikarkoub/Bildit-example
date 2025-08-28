@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Embedded Carousel via SDK</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="container">
+    <h1>Embedded Carousel (SDK Snippet)</h1>
+    <div id="bildit-home"></div>
+    <script src="/sdk.js"></script>
+    <script>
+      // This is exactly what you give clients who don't use React
+      BilditSDK.renderCarousel({
+        container: "#bildit-home",
+        contentId: "homepage-carousel",
+      });
+    </script>
+  </body>
+</html>

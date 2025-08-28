@@ -1,0 +1,21 @@
+{
+  "title": "BILDIT Demo Carousel",
+  "subtitle": "Marketing-ready experiences you can drop anywhere",
+  "slides": [
+    {
+      "id": 1,
+      "image": "/hero1.jpg",
+      "caption": "Back\u2011to\u2011School Sale"
+    },
+    {
+      "id": 2,
+      "image": "/hero2.jpg",
+      "caption": "Fall Collection"
+    },
+    {
+      "id": 3,
+      "image": "/hero3.jpg",
+      "caption": "Members\u2011Only Picks"
+    }
+  ]
+}
